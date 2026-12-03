@@ -25,3 +25,5 @@ We build with the 'release small' flag because 'fast' is not really necessary, a
 ```bash
 zig build-exe cat.zig -O ReleaseSmall -fstrip
 ```
+
+*(zig 0.17.0 and higher)*
