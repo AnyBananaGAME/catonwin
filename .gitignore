@@ -2,3 +2,6 @@
 zig-out/
 zig-pkg/
 *.o
+
+cat.exe
+cat.pdb
